@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduCoding - Belajar Online</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Belajar Lebih Mudah & Menyenangkan</h1>
+            <p>Bergabunglah dengan ribuan pelajar yang sudah sukses melalui EduCoding</p>
+            <a href="login.php" class="btn-primary">Login Sekarang</a>
+        </div>
+        <div class="hero-image">
+            <img src="https://cdn-icons-png.flaticon.com/512/201/201623.png" alt="Ilustrasi Edukasi">
+        </div>
+    </header>
+
+<section id="daftar" class="form-section">
+    <h2>Formulir Pendaftaran</h2>
+    <form action="proses.php" method="POST" class="form-card">
+        <input type="text" name="nama" placeholder="Nama lengkap" required>
+        <input type="email" name="email" placeholder="Email" required>
+        <input type="password" name="password" placeholder="Password" required>
+        <button type="submit">Daftar</button>
+        <a href="login.php" class="btn-secondary">Login</a>
+    </form>
+</section>
+
+</body>
+</html>
